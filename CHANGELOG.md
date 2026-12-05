@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/bruzit-test/.github/compare/v0.3.0...v0.4.0) (2026-12-05)
+
+### Features
+
+* pin github actions by digest with renovate ([12aedeb](https://github.com/bruzit-test/.github/commit/12aedeb782d68253ca9cdb847afb3965f6120537))
+* refresh lock files weekly with renovate ([ad976b1](https://github.com/bruzit-test/.github/commit/ad976b10a44a774ae8b7bb0b9432767d5042a443))
+
 ## [0.3.0](https://github.com/bruzit-test/.github/compare/v0.2.0...v0.3.0) (2026-11-21)
 
 ### Features
