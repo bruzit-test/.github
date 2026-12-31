@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.1](https://github.com/bruzit-test/.github/compare/v0.4.0...v0.4.1) (2026-12-31)
+
+### Bug Fixes
+
+* name the major tag moved by the release workflow ([f76e43f](https://github.com/bruzit-test/.github/commit/f76e43ff762e048e0ed47a28ebe8cd00d2ba9098))
+
 ## [0.4.0](https://github.com/bruzit-test/.github/compare/v0.3.0...v0.4.0) (2026-12-05)
 
 ### Features
