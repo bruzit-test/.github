@@ -18,12 +18,12 @@ Community, best effort; [open a GitHub issue](../../issues).
 
 ## Integration and Deployment
 
-| Workflow                                                                   | Trigger                           | Purpose                                                                            |
-|----------------------------------------------------------------------------|-----------------------------------|------------------------------------------------------------------------------------|
-| [`megalinter.yaml`](.github/workflows/megalinter.yaml)                     | Pull request                      | Lint changed files with MegaLinter, autofix via app; required check.               |
-| [`semantic-release.yaml`](.github/workflows/semantic-release.yaml)         | Push to `main`                    | Version, changelog and GitHub release by semantic-release (`release` environment). |
-| [`megalinter-scheduled.yaml`](.github/workflows/megalinter-scheduled.yaml) | Weekly (Monday 06:53 UTC), manual | Lint the whole codebase with MegaLinter.                                           |
-| [`renovate.yaml`](.github/workflows/renovate.yaml)                         | Hourly, manual                    | Update dependencies in every organization repository with Renovate via app.        |
+| Workflow                                                                   | Trigger                           | Purpose                                                                               |
+|----------------------------------------------------------------------------|-----------------------------------|---------------------------------------------------------------------------------------|
+| [`megalinter.yaml`](.github/workflows/megalinter.yaml)                     | Pull request                      | Lint changed files with MegaLinter, autofix via app; required check.                  |
+| [`semantic-release.yaml`](.github/workflows/semantic-release.yaml)         | Push to `main`                    | Version, changelog, release and `v0` tag by semantic-release (`release` environment). |
+| [`megalinter-scheduled.yaml`](.github/workflows/megalinter-scheduled.yaml) | Weekly (Monday 06:53 UTC), manual | Lint the whole codebase with MegaLinter.                                              |
+| [`renovate.yaml`](.github/workflows/renovate.yaml)                         | Hourly, manual                    | Update dependencies in every organization repository with Renovate via app.           |
 
 ## Contributing
 
